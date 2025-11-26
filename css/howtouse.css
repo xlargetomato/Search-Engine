@@ -1,0 +1,15 @@
+body {
+    min-height: 100vh; /* Minimum height of viewport */
+    position: relative; /* Allow absolute positioning of the footer */
+    margin: 0;
+}
+
+.container {
+    padding-bottom: 50px; /* Reserve space for footer */
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}

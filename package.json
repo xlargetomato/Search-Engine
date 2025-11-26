@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^3.4.3"
+  },
+  "dependencies": {
+    "composer": "^4.1.0",
+    "tesseract-ocr": "^1.0.0"
+  }
+}
